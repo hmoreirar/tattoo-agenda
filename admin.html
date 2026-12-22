@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel — moreno19pablo</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="admin-body">
+    <main class="admin-shell">
+      <section class="admin-login" id="login-view">
+        <a class="brand" href="index.html"><span class="brand-mark">M</span><span>MORENO19<br /><em>PABLO</em></span></a>
+        <p class="eyebrow">Acceso privado</p>
+        <h1>Panel del<br /><em>tatuador.</em></h1>
+        <form id="login-form" class="admin-form">
+          <label>Email<input id="email" type="email" autocomplete="email" required /></label>
+          <label>Contraseña<input id="password" type="password" autocomplete="current-password" required /></label>
+          <button class="button" type="submit">Entrar <span>↗</span></button>
+          <p class="admin-message" id="login-message"></p>
+        </form>
+      </section>
+
+      <section class="admin-dashboard is-hidden" id="dashboard-view">
+        <header class="admin-header"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MORENO19<br /><em>PABLO</em></span></a><div><span id="admin-email"></span><button class="text-button" id="logout">Cerrar sesión</button></div></header>
+        <div class="admin-title"><div><p class="eyebrow">Solicitudes</p><h1>Tu agenda<br /><em>empieza aquí.</em></h1></div><button class="button button-small" id="refresh">Actualizar <span>↻</span></button></div>
+        <div class="admin-stats"><div><strong id="total-count">0</strong><span>Total</span></div><div><strong id="pending-count">0</strong><span>Pendientes</span></div><div><strong id="approved-count">0</strong><span>Aprobadas</span></div></div>
+        <div class="admin-toolbar"><p class="admin-message" id="dashboard-message"></p><label class="filter-label">Filtrar<select id="status-filter"><option value="all">Todas</option><option value="pending">Pendientes</option><option value="reviewing">Revisando</option><option value="approved">Aprobadas</option><option value="rejected">Rechazadas</option><option value="completed">Completadas</option></select></label></div>
+        <div class="requests" id="requests"><p class="empty-state">Cargando solicitudes...</p></div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="admin.js?v=2"></script>
+  </body>
+</html>

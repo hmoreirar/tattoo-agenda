@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reserva tu sesión de tatuaje con moreno19pablo. Elige artista, día y hora, y asegura tu cupo con abono." />
+    <title>Agenda tu sesión — moreno19pablo</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="agenda.css" />
+  </head>
+  <body class="ag-page">
+    <header class="ag-header">
+      <a class="ag-brand" href="index.html">Moreno19<span>Pablo</span></a>
+      <nav class="ag-nav" aria-label="Navegación principal">
+        <a href="#trabajos">Trabajos</a>
+        <a href="https://wa.me/56935781645" target="_blank" rel="noreferrer">WhatsApp</a>
+      </nav>
+      <a class="ag-cta" href="#reservar">Reservar</a>
+    </header>
+
+    <main>
+      <section class="ag-hero ag-wrap">
+        <div class="ag-hero-copy">
+          <p class="ag-eyebrow">Agenda abierta · 2026</p>
+          <h1>Reserva tu<br />sesión.</h1>
+          <p class="ag-lead">Elige servicio, artista, día y hora. Sin cuenta, sin esperar mensajes, con la hora bloqueada al confirmar.</p>
+          <ul class="ag-points">
+            <li>Asesoría y boceto sin abono</li>
+            <li>El abono se descuenta del total</li>
+            <li>Confirmación y código al instante</li>
+          </ul>
+        </div>
+
+        <div class="ag-booking" id="reservar">
+          <div class="ag-progress" id="agenda-progress" aria-hidden="true"></div>
+          <div class="ag-view" id="agenda-view" aria-live="polite">
+            <p class="ag-muted">Cargando agenda…</p>
+          </div>
+          <p class="ag-demo" id="agenda-mode" hidden>Modo demostración: la reserva queda solo en este navegador.</p>
+        </div>
+      </section>
+
+      <section class="ag-work ag-wrap" id="trabajos">
+        <div class="ag-work-head">
+          <h2>Trabajos</h2>
+          <a class="ag-link" href="https://www.instagram.com/moreno19pablo/" target="_blank" rel="noreferrer">@moreno19pablo ↗</a>
+        </div>
+        <div class="ag-gallery">
+          <button class="ag-shot" type="button" data-lightbox="assets/portfolio/responsive/trabajo-1-960.webp" aria-label="Ver trabajo de blackwork">
+            <picture>
+              <source type="image/webp" srcset="assets/portfolio/responsive/trabajo-1-480.webp 480w, assets/portfolio/responsive/trabajo-1-960.webp 960w" sizes="(max-width: 700px) 46vw, 24vw" />
+              <img src="assets/portfolio/467115897_18473723407034159_3054983164323975100_n.jpg" alt="Tatuaje blackwork de una criatura en el brazo" width="1440" height="1748" loading="lazy" decoding="async" />
+            </picture>
+          </button>
+          <button class="ag-shot" type="button" data-lightbox="assets/portfolio/responsive/trabajo-2-960.webp" aria-label="Ver trabajo fine line">
+            <picture>
+              <source type="image/webp" srcset="assets/portfolio/responsive/trabajo-2-480.webp 480w, assets/portfolio/responsive/trabajo-2-960.webp 960w" sizes="(max-width: 700px) 46vw, 24vw" />
+              <img src="assets/portfolio/563356751_18539586217034159_1266511413215657532_n.jpg" alt="Tatuaje fine line de un personaje anime" width="1440" height="1467" loading="lazy" decoding="async" />
+            </picture>
+          </button>
+          <button class="ag-shot" type="button" data-lightbox="assets/portfolio/responsive/trabajo-3-960.webp" aria-label="Ver trabajo de lettering">
+            <picture>
+              <source type="image/webp" srcset="assets/portfolio/responsive/trabajo-3-480.webp 480w, assets/portfolio/responsive/trabajo-3-960.webp 960w" sizes="(max-width: 700px) 46vw, 24vw" />
+              <img src="assets/portfolio/621175538_18558597214034159_4965275786053343322_n.jpg" alt="Tatuaje de personajes Pokémon en el brazo" width="1440" height="1440" loading="lazy" decoding="async" />
+            </picture>
+          </button>
+          <button class="ag-shot" type="button" data-lightbox="assets/portfolio/responsive/trabajo-4-960.webp" aria-label="Ver diseño personalizado">
+            <picture>
+              <source type="image/webp" srcset="assets/portfolio/responsive/trabajo-4-480.webp 480w, assets/portfolio/responsive/trabajo-4-960.webp 960w" sizes="(max-width: 700px) 46vw, 24vw" />
+              <img src="assets/portfolio/638294006_18571752580034159_2074257006040331976_n.jpg" alt="Tatuaje de personaje anime en el brazo" width="1440" height="1513" loading="lazy" decoding="async" />
+            </picture>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ag-footer ag-wrap">
+      <div class="ag-footer-row">
+        <span class="ag-brand ag-brand-footer">Moreno19<span>Pablo</span></span>
+        <span>Talca · Santiago · Santa Cruz</span>
+        <a href="https://wa.me/56935781645" target="_blank" rel="noreferrer">+56 9 3578 1645 ↗</a>
+      </div>
+      <p class="ag-copy">© 2026 Moreno19Pablo · Tatuajes personalizados</p>
+    </footer>
+
+    <dialog class="ag-lightbox" id="lightbox" aria-label="Trabajo ampliado">
+      <button type="button" class="ag-lightbox-close" id="lightbox-close" aria-label="Cerrar">×</button>
+      <img id="lightbox-img" src="" alt="Trabajo del portafolio ampliado" />
+    </dialog>
+
+    <noscript><p class="ag-noscript">Activa JavaScript para reservar en línea. También puedes escribir por WhatsApp.</p></noscript>
+
+    <script src="config.js"></script>
+    <script src="booking-core.js"></script>
+    <script src="booking.js"></script>
+    <script src="agenda.js"></script>
+  </body>
+</html>
